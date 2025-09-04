@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import LandingPage from "./pages/LandingPage"
 import Login from "./pages/Login"
-import SignUp from "./pages/signUp"
+import SignUp from "./pages/SignUp"
 import Profile from "./pages/Profile"
 
 function App() {
